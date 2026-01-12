@@ -14,7 +14,6 @@
 
 ---
 
-## Welcome to the Moxcloud Wiki! 
-
 This wiki will help you get setup using Moxcloud to automate updating your cloudinit images within Proxmox. 
 
+[Getting Started](getting-started)

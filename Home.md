@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="mox-cloud.png" width="200" alt="Mox Cloud Background">
+  <img src="https://github.com/untraceablez/moxcloud/blob/main/mox-cloud.png" width="200" alt="Mox Cloud Background">
 
   <h1>Mox Cloud</h1>
   <p><strong>A launch platform for automated cluster deployment via Terraform, cloud-init, and Proxmox.</strong></p>
